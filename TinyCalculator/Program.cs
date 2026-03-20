@@ -17,7 +17,19 @@ Console.ForegroundColor = ConsoleColor.DarkGreen;
 Console.WriteLine($"{a} * {b} = {a * b}");
 Console.ForegroundColor = ConsoleColor.Green;
 Console.WriteLine($"{a} / {b} = {(double)a / b}");
- 
+Console.ForegroundColor = ConsoleColor.Yellow;
+int faculty = 1;
+for (int i = 1; i <= a; i++)
+{
+    faculty = faculty * i;
+}
+Console.WriteLine($"{a}! = {faculty}");
+int faculty1 = 1;
+for (int i = 1; i <= b; i++)
+{
+    faculty1 = faculty1 * i;
+}
+Console.WriteLine($"{b}! = {faculty}");
 Console.ResetColor();
 
 static int ReadOperand(string title)
