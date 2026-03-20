@@ -1,9 +1,10 @@
 ﻿Console.WriteLine("== Tiny Calculator ==");
 
-Console.Write("Erster Summmand:");
+Console.Write("Erster Operand: ");
 int a = int.Parse(Console.ReadLine());
-Console.WriteLine();
-Console.Write("Zweiter Summand: ");
+Console.Write("Zweiter Operand: ");
 int b = int.Parse(Console.ReadLine());
-Console.WriteLine();
 Console.WriteLine($"{a} + {b} = {a + b}");
+Console.WriteLine($"{a} - {b} = {a - b}");
+Console.WriteLine($"{a} * {b} = {a * b}");
+Console.WriteLine($"{a} / {b} = {a / b}");
