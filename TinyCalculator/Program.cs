@@ -1,5 +1,9 @@
 ﻿Console.WriteLine("== Tiny Calculator ==");
 
-int a = 5;
-int b = 10;
+Console.Write("Erster Summmand:");
+int a = int.Parse(Console.ReadLine());
+Console.WriteLine();
+Console.Write("Zweiter Summand: ");
+int b = int.Parse(Console.ReadLine());
+Console.WriteLine();
 Console.WriteLine($"{a} + {b} = {a + b}");
