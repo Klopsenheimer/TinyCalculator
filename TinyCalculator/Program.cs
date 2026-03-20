@@ -3,18 +3,32 @@
 Console.WriteLine("== Tiny Calculator ==");
 Console.OutputEncoding = Encoding.UTF8;
 Console.ForegroundColor = ConsoleColor.Cyan;
-Console.Write("Erster Operand: ");
-int a = int.Parse(Console.ReadLine());
-Console.Write("Zweiter Operand: ");
-int b = int.Parse(Console.ReadLine());
+
+int a = ReadOperand("Operand 1");
+int b = ReadOperand("Operand 2");
+
 Console.ResetColor();
 
-Console.ForegroundColor= ConsoleColor.DarkYellow;
+Console.ForegroundColor = ConsoleColor.DarkYellow;
 Console.WriteLine($"{a} + {b} = {a + b}");
-Console.ForegroundColor=ConsoleColor.Yellow;
+Console.ForegroundColor = ConsoleColor.Yellow;
 Console.WriteLine($"{a} - {b} = {a - b}");
 Console.ForegroundColor = ConsoleColor.DarkGreen;
 Console.WriteLine($"{a} * {b} = {a * b}");
 Console.ForegroundColor = ConsoleColor.Green;
 Console.WriteLine($"{a} / {b} = {(double)a / b}");
  
+Console.ResetColor();
+
+static int ReadOperand(string title)
+{
+    Console.Write($"{title}: ");
+    int operand;
+    while (!int.TryParse(Console.ReadLine(), out operand))
+    {
+        Console.WriteLine($"FEHLER: {title} ist keine Zahl");
+        Console.Write($"{title}: ");
+    }
+
+    return operand;
+}
